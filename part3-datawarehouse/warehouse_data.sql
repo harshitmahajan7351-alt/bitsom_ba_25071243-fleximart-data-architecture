@@ -1,0 +1,48 @@
+INSERT INTO dim_date VALUES
+(20240101,'2024-01-01','Monday',1,1,'January','Q1',2024,false),
+(20240102,'2024-01-02','Tuesday',2,1,'January','Q1',2024,false),
+(20240106,'2024-01-06','Saturday',6,1,'January','Q1',2024,true),
+(20240115,'2024-01-15','Monday',15,1,'January','Q1',2024,false),
+(20240131,'2024-01-31','Wednesday',31,1,'January','Q1',2024,false),
+(20240201,'2024-02-01','Thursday',1,2,'February','Q1',2024,false),
+(20240205,'2024-02-05','Monday',5,2,'February','Q1',2024,false),
+(20240210,'2024-02-10','Saturday',10,2,'February','Q1',2024,true),
+(20240215,'2024-02-15','Thursday',15,2,'February','Q1',2024,false),
+(20240228,'2024-02-28','Wednesday',28,2,'February','Q1',2024,false);
+INSERT INTO dim_product (product_id, product_name, category, subcategory, unit_price) VALUES
+('P001','Samsung Galaxy S21','Electronics','Mobile',45999),
+('P002','Nike Shoes','Fashion','Footwear',3499),
+('P003','Apple MacBook','Electronics','Laptop',52999),
+('P004','Levis Jeans','Fashion','Clothing',2999),
+('P005','Sony Headphones','Electronics','Audio',1999),
+('P006','Organic Almonds','Groceries','Dry Fruits',899),
+('P007','HP Laptop','Electronics','Laptop',52999),
+('P008','Adidas T-Shirt','Fashion','Clothing',1299),
+('P009','Basmati Rice','Groceries','Grains',650),
+('P010','OnePlus Nord','Electronics','Mobile',45999),
+('P011','Puma Sneakers','Fashion','Footwear',4599),
+('P012','Dell Monitor','Electronics','Monitor',12999),
+('P013','Woodland Shoes','Fashion','Footwear',5499),
+('P014','iPhone 13','Electronics','Mobile',69999),
+('P015','Organic Honey','Groceries','Food',450);
+INSERT INTO dim_customer (customer_id, customer_name, city, state, customer_segment) VALUES
+('C001','Rahul Sharma','Bangalore','Karnataka','High'),
+('C002','Priya Patel','Mumbai','Maharashtra','Medium'),
+('C003','Amit Kumar','Delhi','Delhi','Low'),
+('C004','Sneha Reddy','Hyderabad','Telangana','Medium'),
+('C005','Vikram Singh','Chennai','Tamil Nadu','High'),
+('C006','Anjali Mehta','Bangalore','Karnataka','Low'),
+('C007','Ravi Verma','Pune','Maharashtra','Medium'),
+('C008','Pooja Iyer','Bangalore','Karnataka','High'),
+('C009','Karthik Nair','Kochi','Kerala','Medium'),
+('C010','Deepa Gupta','Delhi','Delhi','Low'),
+('C011','Arjun Rao','Hyderabad','Telangana','High'),
+('C012','Lakshmi Krishnan','Chennai','Tamil Nadu','Medium');
+INSERT INTO fact_sales (date_key, product_key, customer_key, quantity_sold, unit_price, discount_amount, total_amount) VALUES
+(20240115,1,1,1,45999,0,45999),
+(20240115,3,2,1,52999,2000,50999),
+(20240131,5,3,2,1999,0,3998),
+(20240201,7,4,1,52999,0,52999),
+(20240210,10,5,1,45999,3000,42999),
+(20240215,12,6,1,12999,0,12999),
+(20240228,14,7,1,69999,5000,64999);
